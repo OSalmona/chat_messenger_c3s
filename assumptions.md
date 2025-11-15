@@ -1,0 +1,6 @@
+- Application is implemented by react js
+- using bootstap in styling
+- responsive chat is implemented - need more enhancement
+- sending and receving message is implemented
+- link preview not completed
+- user name to test [user_871 , user_851 , user_931 , user_791 , user_61] -> you can find more in src\utils\generateRandomUser.js
